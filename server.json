@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ares-sms/ares",
+  "title": "ARES: SMS codes and temp mail",
+  "description": "Buy a phone number or temporary email, receive the verification code, get a refund if none comes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ares-sms.com/en/mcp-ai-agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ares-sms.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "\"Bearer <ARES API key>\". Create the key in the Tools menu at https://ares-sms.com",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/andrew453654/ares-mcp",
+    "source": "github"
+  }
+}
