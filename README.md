@@ -234,8 +234,8 @@ If you don't use MCP, there is a [REST API](https://ares-sms.com/api/v1/docs).
 | --- | --- |
 | `401 Unauthorized` | Check that the header is `Authorization: Bearer YOUR_ARES_KEY` and that the key was not revoked. |
 | `subkey_read_only` | The sub-key can only read. Create one with read and buy access. |
-| `daily_spend_limit_exceeded` | The sub-key reached its daily limit. Raise it or wait until the next day (UTC). |
-| `ip_not_allowed` | Add the agent's IP address to the sub-key's allowlist. |
+| `daily_spend_limit_exceeded` | The sub-key reached its daily limit. Wait until the next day (UTC) or create a sub-key with a higher limit. |
+| `ip_not_allowed` | Create a sub-key that allows the IP address of the agent. |
 | Tools don't appear | Restart the client. Some clients need a `type` field, see [all clients](docs/clients.md). |
 | The local bridge doesn't start | Run `ARES_API_KEY=... npx -y github:andrew453654/ares-mcp --self-test`. |
 
