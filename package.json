@@ -1,0 +1,36 @@
+{
+  "name": "ares-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local stdio bridge for the hosted ARES MCP server: phone numbers, temporary email and verification codes for AI agents",
+  "type": "module",
+  "bin": {
+    "ares-mcp": "bin/ares-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test test/ares-mcp.test.mjs",
+    "docs:tools": "node scripts/generate-tools-doc.mjs"
+  },
+  "homepage": "https://ares-sms.com/en/mcp-ai-agents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrew453654/ares-mcp.git"
+  },
+  "bugs": "https://github.com/andrew453654/ares-mcp/issues",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sms-verification",
+    "otp",
+    "temp-mail",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}

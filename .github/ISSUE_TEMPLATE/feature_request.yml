@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest a tool, a parameter or a client guide
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What do you want your agent to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?

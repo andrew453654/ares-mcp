@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Order, balance or refund question
+    url: https://t.me/arescontrol
+    about: Contact ARES support in Telegram. Do not post order details here.
+  - name: API and MCP documentation
+    url: https://ares-sms.com/api/v1/docs
+    about: Endpoints, parameters and error codes.
