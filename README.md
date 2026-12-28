@@ -26,7 +26,7 @@
   <a href="https://t.me/arescontrol">Support</a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 ARES is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server. There is nothing to install: add the address and your API key to your client.
 
@@ -134,7 +134,7 @@ codex mcp add ares --url https://ares-sms.com/api/v1/mcp --bearer-token-env-var 
 
 </details>
 
-Windsurf, Cline, Roo Code, Gemini CLI, Zed, LibreChat and others: see [all clients](docs/clients.md).
+Windsurf, Cline, Roo Code, Gemini CLI, Zed, Cherry Studio, Kimi, Qwen and others: see [all clients](docs/clients.md).
 
 ### 3. Ask
 

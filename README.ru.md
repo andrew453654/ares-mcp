@@ -26,7 +26,7 @@
   <a href="https://t.me/arescontrol">Поддержка</a>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
+<p align="center"><a href="README.md">English</a> · <b>Русский</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
 ARES — это готовый [MCP-сервер](https://modelcontextprotocol.io), который работает на нашей стороне. Устанавливать ничего не нужно: добавьте в свой клиент адрес и API-ключ.
 

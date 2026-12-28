@@ -21,6 +21,10 @@ Replace `YOUR_ARES_KEY` with a key from the Tools menu at [ares-sms.com](https:/
 - [Roo Code](#roo-code)
 - [Zed](#zed)
 - [LibreChat](#librechat)
+- [Cherry Studio](#cherry-studio)
+- [Kimi Code CLI](#kimi-code-cli)
+- [Qwen Code](#qwen-code)
+- [Trae](#trae)
 - [Any other client](#any-other-client)
 - [Local bridge](#local-bridge)
 
@@ -182,6 +186,53 @@ mcpServers:
     url: https://ares-sms.com/api/v1/mcp
     headers:
       Authorization: "Bearer YOUR_ARES_KEY"
+```
+
+## Cherry Studio
+
+In Settings, open MCP Servers, choose to add a server and import it from JSON:
+
+```json
+{
+  "mcpServers": {
+    "ares": {
+      "type": "streamableHttp",
+      "url": "https://ares-sms.com/api/v1/mcp",
+      "headers": { "Authorization": "Bearer YOUR_ARES_KEY" }
+    }
+  }
+}
+```
+
+## Kimi Code CLI
+
+```bash
+kimi mcp add --transport http ares https://ares-sms.com/api/v1/mcp \
+  --header "Authorization: Bearer YOUR_ARES_KEY"
+```
+
+Check the connection with `kimi mcp test ares`.
+
+## Qwen Code
+
+```bash
+qwen mcp add --transport http ares https://ares-sms.com/api/v1/mcp \
+  --header "Authorization: Bearer YOUR_ARES_KEY"
+```
+
+## Trae
+
+File: `.trae/mcp.json` in a project. Turn on project MCP in the Trae settings first.
+
+```json
+{
+  "mcpServers": {
+    "ares": {
+      "url": "https://ares-sms.com/api/v1/mcp",
+      "headers": { "Authorization": "Bearer YOUR_ARES_KEY" }
+    }
+  }
+}
 ```
 
 ## Any other client
