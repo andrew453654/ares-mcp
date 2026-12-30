@@ -5,7 +5,7 @@ import { writeFile } from "node:fs/promises";
 const MCP_URL = "https://ares-sms.com/api/v1/mcp";
 
 const GROUPS = [
-  ["Account", ["ares_get_account"]],
+  ["Account", ["ares_get_account", "ares_create_topup_invoice", "ares_check_topup"]],
   [
     "SMS numbers",
     [
