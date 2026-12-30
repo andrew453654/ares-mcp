@@ -36,6 +36,12 @@ ARES 是一个托管的 [MCP](https://modelcontextprotocol.io) 服务器，无�
 - **支出可控。** 为智能体单独创建密钥，并设置每日美元限额。
 - **信誉检测。** 查看手机号或邮箱的欺诈风险和线路类型。
 
+## 演示
+
+<p align="center"><img src="assets/demo-zh.gif" alt="智能体比较价格，购买用于 Amazon 的美国号码，并读取短信验证码" width="100%"></p>
+
+<p align="center"><sub>2026 年 12 月 30 日真实购买过程的回放。等待时间已剪掉，号码部分隐藏。</sub></p>
+
 ## 快速开始
 
 ### 1. 获取密钥

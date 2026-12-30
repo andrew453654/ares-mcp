@@ -36,6 +36,12 @@ ARES is a hosted [Model Context Protocol](https://modelcontextprotocol.io) serve
 - **Spending under control.** Give the agent its own key with a daily USD limit.
 - **Reputation checks.** See the fraud risk and line type of a phone number or email.
 
+## Demo
+
+<p align="center"><img src="assets/demo-en.gif" alt="The agent compares prices, buys a US number for Amazon and reads the code from the SMS" width="100%"></p>
+
+<p align="center"><sub>A replay of a real purchase made on December 30, 2026. The waiting time is cut and the number is partly hidden.</sub></p>
+
 ## Quick start
 
 ### 1. Get a key
