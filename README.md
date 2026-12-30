@@ -193,6 +193,8 @@ You can see the tool list without a key. Every tool call needs one. Parameters a
 | `ares_manage_email_order` | Cancel, reuse or extend an inbox | Yes |
 | **Account and checks** | | |
 | `ares_get_account` | See the balance and subscription status | |
+| `ares_create_topup_invoice` | Get a payment link to top up the balance. You pay it yourself. | |
+| `ares_check_topup` | Check whether the invoice was paid | |
 | `ares_check_reputation` | Check the fraud risk and line type of a number or email | Yes |
 
 ## Give the agent a limited key

@@ -117,6 +117,8 @@ VS Code, Codex, Windsurf, Cline, Roo Code, Gemini CLI, Zed и LibreChat: [нас
 | `ares_manage_email_order` | Отменяет, повторяет или продлевает заказ | Да |
 | **Аккаунт и проверки** | | |
 | `ares_get_account` | Показывает баланс и подписку | |
+| `ares_create_topup_invoice` | Создаёт ссылку на пополнение баланса, оплачиваете её вы сами | |
+| `ares_check_topup` | Проверяет, оплачен ли счёт | |
 | `ares_check_reputation` | Проверяет риск и тип линии номера или почты | Да |
 
 ## Ограниченный ключ для агента

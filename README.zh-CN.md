@@ -171,6 +171,8 @@ VS Code、Codex、Windsurf、Cline、Roo Code、Gemini CLI、Zed 和 LibreChat �
 | `ares_manage_email_order` | 取消、重复使用或延长邮箱订单 | 是 |
 | **账户与检测** | | |
 | `ares_get_account` | 查看余额和订阅状态 | |
+| `ares_create_topup_invoice` | 生成充值付款链接，由你本人付款 | |
+| `ares_check_topup` | 查询充值账单是否已付款 | |
 | `ares_check_reputation` | 检测手机号或邮箱的欺诈风险和线路类型 | 是 |
 
 ## 为智能体设置受限密钥
