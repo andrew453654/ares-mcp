@@ -3,8 +3,17 @@
   "name": "com.ares-sms/ares",
   "title": "ARES: SMS codes and temp mail",
   "description": "Buy a phone number or temporary email, receive the verification code, get a refund if none comes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://ares-sms.com/en/mcp-ai-agents",
+  "icons": [
+    {
+      "src": "https://ares-sms.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
