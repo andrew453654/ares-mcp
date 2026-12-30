@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/?q=com.ares-sms%2Fares"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fcom.ares-sms%252Fares%2Fversions%2Flatest&query=%24.server.version&label=MCP%20Registry&color=E03228" alt="MCP Registry version"></a>
   <a href="https://glama.ai/mcp/connectors/com.ares-sms/ares"><img src="https://img.shields.io/badge/Glama-listed-2b2b2b" alt="Listed on Glama"></a>
+  <a href="https://mcpservers.org/servers/andrew453654/ares-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
   <a href="https://github.com/andrew453654/ares-mcp/actions/workflows/ci.yml"><img src="https://github.com/andrew453654/ares-mcp/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2b2b2b" alt="MIT license"></a>
 </p>
